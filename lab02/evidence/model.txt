@@ -1,0 +1,14 @@
+PASS normal {'svc': 1, 'pend': 1477, 'tick': 739} gate 0
+PASS invalid_inputs {'svc': 1, 'pend': 849, 'tick': 425} gate 0
+PASS stale_after_wear {'svc': 1, 'pend': 453, 'tick': 227} gate 0
+PASS request_timeout {'svc': 1, 'pend': 1633, 'tick': 817} gate 0
+PASS no_host {'svc': 1, 'pend': 1069, 'tick': 535} gate 0
+PASS line_noise {'svc': 1, 'pend': 319, 'tick': 160} gate 0
+PASS simultaneous {'svc': 1, 'pend': 225, 'tick': 113} gate 0
+PASS wrong_pulse {'svc': 1, 'pend': 1067, 'tick': 534} gate 0
+PASS fault {'svc': 1, 'pend': 533, 'tick': 267} gate 0
+PASS cpu_freeze {'svc': 1, 'pend': 565, 'tick': 283} gate 0
+PASS short_stall {'svc': 1, 'pend': 237, 'tick': 119} gate 0
+PASS stale_boot {'svc': 1, 'pend': 1647, 'tick': 824} gate 0
+PASS pty_roundtrip {'svc': 1, 'pend': 689, 'tick': 345} gate 0
+PASS 13 scenarios

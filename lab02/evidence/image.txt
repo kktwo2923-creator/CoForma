@@ -1,0 +1,2 @@
+ELF32 ARM EABI reset 0x20000171 loads [address, image, memory] [['0x20000000', 192, 192], ['0x200000c0', 4660, 4660], ['0x200012f4', 48, 48], ['0x20001324', 4, 3580]]
+SRAM bytes 4904 SHA-256 1d73075a19c47f8b1be48bf0b28dc5edeb0c98e30a44391216a6d20eab389ee0

@@ -1,0 +1,4 @@
+c27ffc16f66392efd5873be69732878b7b22f72d41d8daf817b6f8d99461eb30  lab02/vendor/ARM_CM0/port.c
+7f39c63e8ec678a48013dee7881f2feb88b70fb795b6f4822f8d4665edb0a84e  lab02/vendor/ARM_CM0/portasm.c
+fd0006314dde8594376e51f0380bd8a5ac422c0d13960c0d6f537914dc856381  lab02/vendor/ARM_CM0/portasm.h
+d2b4b28d401978ab4e0b7bd11296ad03d47f419180646600a5f512fc68d5dba4  lab02/vendor/ARM_CM0/portmacro.h

@@ -1,0 +1,43 @@
+$comment CoForma 02 - simulation only $end
+$timescale 1ns $end
+$scope module cpu_freeze $end
+$var wire 1 a running $end
+$var wire 1 b heartbeat $end
+$var wire 1 c raw_permit $end
+$var wire 1 d protected_model $end
+$upscope $end
+$enddefinitions $end
+#0
+1a
+0b
+0c
+0d
+#50384
+0b
+0c
+#109082560
+1b
+1c
+1d
+#119070160
+0b
+#129070080
+1b
+#139070000
+0b
+#143500000
+0a
+#164070000
+0d
+#200500000
+1a
+#200503152
+0c
+#333081400
+1b
+1c
+1d
+#334066512
+0b
+0c
+0d
