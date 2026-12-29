@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>CoForma · 眼镜试戴台</title><style>@@STYLE@@</style></head>
+<body><main>
+<header><div class="word"><svg width="31" height="27" viewBox="0 0 32 26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M19 4H12a9 9 0 0 0 0 18h5L29 4H19L9 19"/></svg>CoForma</div><span>眼镜试戴台 04</span><button id="reset" class="subtle">重置</button></header>
+<section id="stage" aria-label="眼镜显示镜像">
+@@TOWN@@<video id="live" muted playsinline autoplay hidden aria-label="仅本地相机画面"></video><img id="photo" hidden alt="自选背景"><div id="shade"></div>
+<button id="stopCam" hidden>关闭相机</button>
+<div class="status"><span id="dot"></span><span id="state">启动模型</span><button id="expand" aria-label="切换沉浸预览"><svg viewBox="0 0 24 24" width="21" height="21" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5m-8 0H3v-5"/></svg><span>沉浸</span></button></div>
+<div id="viewport"><canvas id="hud" width="500" height="220" aria-label="模拟眼镜显示内容"></canvas></div>
+<div id="screenInfo" hidden></div><div class="stamp"><span id="res">500 × 220</span><span id="viewName">主视图</span></div>
+<div class="quick"><button id="qPrev">上一页</button><button id="qDash">抬头</button><button id="qNext">下一页</button></div>
+</section>
+<nav class="tabs" aria-label="场景"><button data-scene="nav">导航</button><button data-scene="captions">字幕</button><button data-scene="prompt">提词</button><button data-scene="ai">识别</button></nav>
+<div id="note" role="status">正在加载离线模型…</div>
+<div class="keys"><button id="wear">摘下</button><button id="tap">结束应用</button><button id="head">抬头看板</button><button id="next">下一步</button></div>
+<div id="editor" hidden><label for="draft">自定义提词，每行一页</label><textarea id="draft" rows="3" maxlength="360">让眼镜理解佩戴者的需求。&#10;轻操作交给实时系统。&#10;需要复杂内容时再唤醒主机。</textarea><button id="apply">更新提词</button></div>
+<article><div class="row"><h2>控制器</h2><b id="health">ARM 模型</b></div>
+<div class="signals"><div>主机请求<b id="hostState">—</b></div><div>显示许可<b id="gateState">—</b></div><div>性能授权<b id="fastState">—</b></div></div>
+<div class="row mono"><span id="ticks">SysTick —</span><span id="ops">— 条指令</span><button id="time">推进 100 ms</button></div>
+</article>
+<details id="tools"><summary>显示与交互设置</summary>
+<div class="setting"><label for="profile">画布规格</label><select id="profile"><option value="500x220">500 × 220</option><option value="576x288">576 × 288</option><option value="640x480">640 × 480</option><option value="640x200">640 × 200</option></select></div>
+<div class="setting"><label for="light">显示亮度</label><input type="range" id="light" min="40" max="100" value="100"></div>
+<div class="setting"><label for="bg">视野背景</label><select id="bg"><option value="city">滨江步道</option><option value="dark">纯黑镜像</option></select></div>
+<button id="cam">开启后置相机背景</button><p id="camInfo" role="status">可选。点按后才申请摄像头权限，仅作本地背景，不录音、不录像、不上传。离开页面或摘下即停止。</p>
+<div class="row"><label for="choose" class="file">用本地照片试戴</label><input type="file" hidden id="choose" accept="image/jpeg,image/png,image/webp"><button id="clearPhoto">清除照片</button></div><p>照片只在页面内显示，不上传、不保存。文件选择取决于当前浏览器。</p></details>
+<details id="lab"><summary>异常测试与任务分配</summary>
+<div class="keys"><button id="local">轻反馈</button><button id="heat">模拟过热</button><button id="loss">主机失联</button><button id="freeze">控制器停机</button></div>
+<p id="route"></p><p id="diagnostic">选择“识别”后模拟停机，观察原始请求与主机授权的区别。</p><ol id="history"></ol></details>
+<details id="about"><summary>运行边界与组件声明</summary><p>本地指令模拟：运行合构实验 03 的 ARM 目标程序与 FreeRTOS，JavaScript 模拟主机握手、授权和画面。页面用虚拟时间，切换场景或推进时间时执行指令，闲置时不持续占用。不是实物眼镜，也不是 Mentra 客户端。</p><p>内容均为演示。导航不是实际路线，字幕和识别是预设样例。相机仅在手动选择时用作背景，不参与识别，不调用麦克风、定位或云端 AI。画布只模拟布局比例，不复现光学效果。可左右滑动视野翻页，点按看板切换。</p><p>模型指纹：<code>@@MODEL@@</code></p><p>以下条款仅适用于列明的第三方部分。CoForma 原创部分尚未指定开源许可证。</p><pre>@@TERMS@@</pre></details>
+<footer>合构 · 离线演示　/　不连接真实设备</footer>
+</main><noscript>必须启用 JavaScript 才能运行预览。</noscript><script>@@BUNDLE@@</script></body></html>

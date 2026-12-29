@@ -1,0 +1,282 @@
+{
+  "source_sha256": "f10848a8aa19f1a1974c7d853d1cf2aa0470159ab036ff878812a3b7116d3f30",
+  "cases": {
+    "always": {
+      "display_sessions": 8,
+      "raw": [
+        [
+          2569075328,
+          2718073920
+        ],
+        [
+          5783049616,
+          5932048208
+        ]
+      ],
+      "grants": [
+        [
+          3,
+          2569075328,
+          2718073920,
+          "cancel"
+        ],
+        [
+          7,
+          5783049616,
+          5932048208,
+          "cancel"
+        ]
+      ]
+    },
+    "tail0": {
+      "display_sessions": 8,
+      "raw": [
+        [
+          2569075328,
+          2718073920
+        ],
+        [
+          5783049616,
+          5932048208
+        ]
+      ],
+      "grants": [
+        [
+          3,
+          2569075328,
+          2718073920,
+          "cancel"
+        ],
+        [
+          7,
+          5783049616,
+          5932048208,
+          "cancel"
+        ]
+      ]
+    },
+    "tail100": {
+      "display_sessions": 8,
+      "raw": [
+        [
+          2569075328,
+          2718074080
+        ],
+        [
+          5783049616,
+          5932048368
+        ]
+      ],
+      "grants": [
+        [
+          3,
+          2569075328,
+          2718074080,
+          "cancel"
+        ],
+        [
+          7,
+          5783049616,
+          5932048368,
+          "cancel"
+        ]
+      ]
+    },
+    "tail250": {
+      "display_sessions": 8,
+      "raw": [
+        [
+          2569075328,
+          2718074080
+        ],
+        [
+          5783049616,
+          5932048368
+        ]
+      ],
+      "grants": [
+        [
+          3,
+          2569075328,
+          2718074080,
+          "cancel"
+        ],
+        [
+          7,
+          5783049616,
+          5932048368,
+          "cancel"
+        ]
+      ]
+    },
+    "tail500": {
+      "display_sessions": 8,
+      "raw": [
+        [
+          2569075328,
+          2718074080
+        ],
+        [
+          5783049616,
+          5932048368
+        ]
+      ],
+      "grants": [
+        [
+          3,
+          2569075328,
+          2718074080,
+          "cancel"
+        ],
+        [
+          7,
+          5783049616,
+          5932048368,
+          "cancel"
+        ]
+      ]
+    },
+    "idle_feedback": {
+      "display_sessions": 0,
+      "raw": [],
+      "grants": []
+    },
+    "no_wake": {
+      "display_sessions": 0,
+      "raw": [],
+      "grants": []
+    },
+    "total_budget": {
+      "display_sessions": 0,
+      "raw": [],
+      "grants": []
+    },
+    "premature": {
+      "display_sessions": 0,
+      "raw": [],
+      "grants": []
+    },
+    "cancel_restart": {
+      "display_sessions": 1,
+      "raw": [],
+      "grants": []
+    },
+    "thermal": {
+      "display_sessions": 1,
+      "raw": [
+        [
+          112094672,
+          116076400
+        ]
+      ],
+      "grants": [
+        [
+          1,
+          112094672,
+          116076400,
+          "cancel"
+        ]
+      ]
+    },
+    "battery": {
+      "display_sessions": 2,
+      "raw": [
+        [
+          648090632,
+          652067752
+        ]
+      ],
+      "grants": [
+        [
+          2,
+          648090632,
+          652067752,
+          "cancel"
+        ]
+      ]
+    },
+    "burst_limit": {
+      "display_sessions": 1,
+      "raw": [
+        [
+          112094672,
+          1113084696
+        ]
+      ],
+      "grants": [
+        [
+          1,
+          112094672,
+          1112094672,
+          "cap"
+        ]
+      ]
+    },
+    "no_renewal": {
+      "display_sessions": 1,
+      "raw": [
+        [
+          112094672,
+          513089048
+        ]
+      ],
+      "grants": [
+        [
+          1,
+          112094672,
+          513089048,
+          "cancel"
+        ]
+      ]
+    },
+    "grace_cancel": {
+      "display_sessions": 1,
+      "raw": [],
+      "grants": []
+    },
+    "freeze": {
+      "display_sessions": 1,
+      "raw": [
+        [
+          112094672,
+          207003472
+        ]
+      ],
+      "grants": [
+        [
+          1,
+          112094672,
+          167075872,
+          "timeout"
+        ]
+      ]
+    },
+    "held_buttons": {
+      "display_sessions": 0,
+      "raw": [],
+      "grants": []
+    }
+  },
+  "freeze_delta_ns": 39927600,
+  "admission": [
+    {
+      "status": "ok",
+      "target": "NPU",
+      "reason": null,
+      "wake_ms": 0,
+      "finish_ms": 124
+    },
+    {
+      "status": "degraded",
+      "target": "CPU",
+      "reason": "fast_not_allowed",
+      "wake_ms": 0,
+      "finish_ms": 200
+    },
+    {
+      "status": "reject",
+      "target": null,
+      "reason": "deadline"
+    }
+  ]
+}

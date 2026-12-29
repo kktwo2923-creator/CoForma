@@ -1,0 +1,16 @@
+{
+  "standalone_arm_instructions": 1160274,
+  "heartbeat": 599072464,
+  "freeze": 601000000,
+  "cut": 624072464,
+  "compared": [
+    [
+      "freeze",
+      167075872
+    ],
+    [
+      "burst_limit",
+      1112094672
+    ]
+  ]
+}

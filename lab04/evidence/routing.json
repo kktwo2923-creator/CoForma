@@ -1,0 +1,208 @@
+{
+  "model": "synthetic ms, all ready at 0, single queue, skip infeasible",
+  "service_ms": {
+    "feedback": [
+      [
+        "RT",
+        2
+      ]
+    ],
+    "navigation": [
+      [
+        "CPU",
+        9
+      ]
+    ],
+    "graphics": [
+      [
+        "GPU",
+        6
+      ],
+      [
+        "CPU",
+        11
+      ]
+    ],
+    "recognition": [
+      [
+        "NPU",
+        10
+      ],
+      [
+        "CPU",
+        32
+      ]
+    ],
+    "qa": [
+      [
+        "CLOUD",
+        90
+      ]
+    ]
+  },
+  "wake_ms": 15,
+  "low_pct": 20,
+  "counts": {
+    "positive": 10,
+    "negative": 29,
+    "degraded": 4
+  },
+  "urgent": {
+    "jobs": [
+      [
+        "recognition",
+        52
+      ],
+      [
+        "navigation",
+        9
+      ],
+      [
+        "navigation",
+        18
+      ]
+    ],
+    "fifo": {
+      "on_time": 1,
+      "rejected": 2,
+      "elapsed_ms": 32,
+      "trace": [
+        {
+          "index": 0,
+          "start_ms": 0,
+          "status": "degraded",
+          "target": "CPU",
+          "reason": "fast_not_allowed",
+          "wake_ms": 0,
+          "finish_ms": 32
+        },
+        {
+          "index": 1,
+          "start_ms": 32,
+          "status": "reject",
+          "target": null,
+          "reason": "expired"
+        },
+        {
+          "index": 2,
+          "start_ms": 32,
+          "status": "reject",
+          "target": null,
+          "reason": "expired"
+        }
+      ]
+    },
+    "edf": {
+      "on_time": 3,
+      "rejected": 0,
+      "elapsed_ms": 50,
+      "trace": [
+        {
+          "index": 1,
+          "start_ms": 0,
+          "status": "ok",
+          "target": "CPU",
+          "reason": null,
+          "wake_ms": 0,
+          "finish_ms": 9
+        },
+        {
+          "index": 2,
+          "start_ms": 9,
+          "status": "ok",
+          "target": "CPU",
+          "reason": null,
+          "wake_ms": 0,
+          "finish_ms": 18
+        },
+        {
+          "index": 0,
+          "start_ms": 18,
+          "status": "degraded",
+          "target": "CPU",
+          "reason": "fast_not_allowed",
+          "wake_ms": 0,
+          "finish_ms": 50
+        }
+      ]
+    }
+  },
+  "counterexample": {
+    "jobs": [
+      [
+        "navigation",
+        33
+      ],
+      [
+        "navigation",
+        34
+      ],
+      [
+        "recognition",
+        32
+      ]
+    ],
+    "fifo": {
+      "on_time": 2,
+      "rejected": 1,
+      "elapsed_ms": 18,
+      "trace": [
+        {
+          "index": 0,
+          "start_ms": 0,
+          "status": "ok",
+          "target": "CPU",
+          "reason": null,
+          "wake_ms": 0,
+          "finish_ms": 9
+        },
+        {
+          "index": 1,
+          "start_ms": 9,
+          "status": "ok",
+          "target": "CPU",
+          "reason": null,
+          "wake_ms": 0,
+          "finish_ms": 18
+        },
+        {
+          "index": 2,
+          "start_ms": 18,
+          "status": "reject",
+          "target": null,
+          "reason": "deadline"
+        }
+      ]
+    },
+    "edf": {
+      "on_time": 1,
+      "rejected": 2,
+      "elapsed_ms": 32,
+      "trace": [
+        {
+          "index": 2,
+          "start_ms": 0,
+          "status": "degraded",
+          "target": "CPU",
+          "reason": "fast_not_allowed",
+          "wake_ms": 0,
+          "finish_ms": 32
+        },
+        {
+          "index": 0,
+          "start_ms": 32,
+          "status": "reject",
+          "target": null,
+          "reason": "deadline"
+        },
+        {
+          "index": 1,
+          "start_ms": 32,
+          "status": "reject",
+          "target": null,
+          "reason": "deadline"
+        }
+      ]
+    }
+  }
+}
