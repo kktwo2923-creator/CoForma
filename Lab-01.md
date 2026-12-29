@@ -24,7 +24,7 @@
 
 ## 在 Linux 上复现
 
-在解压后的 `glass-lab/` 目录运行。需要支持 pthread 的 Linux、C11 编译器（如 GCC）、Python 3.9+、普通用户进程间通信和对子进程发送信号的权限。源码已带本实验使用的 FreeRTOS 部分，不用下载 SDK、不要求 root、不需联网。
+在项目根目录（实验源码包解压后的 `CoForma/`）运行。需要支持 pthread 的 Linux、C11 编译器（如 GCC）、Python 3.9+、普通用户进程间通信和对子进程发送信号的权限。源码已带本实验使用的 FreeRTOS 部分，不用下载 SDK、不要求 root、不需联网。
 
 ```sh
 sha256sum -c vendor/SHA256SUMS
