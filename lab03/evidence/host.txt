@@ -1,0 +1,4 @@
+PASS test_stream
+PASS test_order
+PASS test_generations
+PASS test_cli

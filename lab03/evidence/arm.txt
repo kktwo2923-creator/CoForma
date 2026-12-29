@@ -1,0 +1,18 @@
+PASS always 0 resumes 10000000000 requested ns
+PASS tail0 8 resumes 1288011584 requested ns
+PASS tail100 6 resumes 2062887976 requested ns
+PASS tail250 4 resumes 2742914376 requested ns
+PASS tail500 3 resumes 3707922576 requested ns
+PASS idle_feedback 21 steps
+PASS no_wake 5 steps
+PASS total_budget 7 steps
+PASS premature 10 steps
+PASS cancel_restart 10 steps
+PASS thermal 20 steps
+PASS battery 14 steps
+PASS burst_limit 28 steps
+PASS no_renewal 8 steps
+PASS grace_cancel 7 steps
+PASS freeze 9 steps
+PASS held_buttons 6 steps
+PASS 17 runs; 555 steps

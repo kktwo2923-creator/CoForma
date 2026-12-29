@@ -1,0 +1,11 @@
+PASS: matching application workload, GPIO, worker transitions, external protection
+case        requested_ms  share_pct  resumes
+always      10000.000000  100.00000       0
+tail0        1288.011584   12.88012       8
+tail100      2062.887976   20.62888       6
+tail250      2742.914376   27.42914       4
+tail500      3707.922576   37.07923       3
+Compared with immediate release: extra permitted milliseconds per avoided wake
+tail100: 387.438196
+tail250: 363.725698
+tail500: 483.982198
