@@ -1,0 +1,10 @@
+guard: 133 assertions passed
+PASS daily 13 snapshots
+PASS stopped 12 snapshots
+PASS no_ready 7 snapshots
+PASS removal_while_frozen 7 snapshots
+PASS crash 6 snapshots
+PASS out_of_order 10 snapshots
+PASS stale_keep 7 snapshots
+PASS rt_pause 5 snapshots
+PASS 8 scenarios; 67 snapshots

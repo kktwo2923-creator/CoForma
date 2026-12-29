@@ -1,0 +1,10 @@
+PASS four negative synthetic inputs
+PASS short_rewear resume
+PASS user_paused_before stay paused
+PASS user_paused_after stay paused
+PASS player_changed stay paused
+PASS sensor_invalid stay paused
+PASS sensor_lost_while_off stay paused
+PASS at_limit stay paused
+PASS past_limit stay paused
+PASS no display session was requested
